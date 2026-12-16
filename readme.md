@@ -6,6 +6,17 @@
 
 Ported from [Refined GitHub](https://github.com/refined-github/refined-github), adapted for Codeberg/Forgejo.
 
+## Install on Firefox
+
+The extension is not signed by Mozilla, so it needs Firefox Developer Edition, Nightly or ESR. Firefox Release ignores the setting in step 1.
+
+1. Open `about:config`, search for `xpinstall.signatures.required` and set it to `false`.
+2. Download the `.xpi` file from the [latest release](https://github.com/lewis-australia/refined-forgejo/releases/latest).
+3. Open `about:addons`, click the gear icon, choose **Install Add-on From File…** and pick the `.xpi` file.
+4. Open the extension's options, add your Forgejo site and allow access when Firefox asks.
+
+Firefox does not update the extension on its own. Repeat steps 2 and 3 for each new release.
+
 ## Legend
 
 - [x] Ported
