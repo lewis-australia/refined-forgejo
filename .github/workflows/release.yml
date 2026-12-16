@@ -43,4 +43,5 @@ jobs:
         run: |
           FILENAME="$PROJECT_NAME-$DAILY_VERSION-for-local-testing-only.zip"
           zip -r "$FILENAME" ./*
-          gh release create "$DAILY_VERSION" "$FILENAME" --draft --generate-notes
+          cp "$FILENAME" "$PROJECT_NAME-$DAILY_VERSION.xpi"
+          gh release create "$DAILY_VERSION" "$FILENAME" "$PROJECT_NAME-$DAILY_VERSION.xpi" --draft --generate-notes
